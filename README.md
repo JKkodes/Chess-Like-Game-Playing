@@ -20,11 +20,15 @@ A human moves a white piece. An overhead camera photographs the board, a small C
 
 ```mermaid
 flowchart LR
-    A human moves a white piece. An overhead camera photographs the board, ... The whole system runs in the Webots simulator.
-
-(yahan se mermaid wala hissa tha)
-
-## Features
+    A[Human moves<br/>a white piece] --> B[Overhead camera<br/>640 x 640]
+    B --> C[Cut into<br/>64 square crops]
+    C --> D[CNN<br/>empty / white / black]
+    D --> E[Move matching<br/>python-chess]
+    E --> F[Stockfish<br/>picks the reply]
+    F --> G[Lite 6 arm<br/>plays the move]
+    G -- "state.json: ready" --> B
+ 
+```
 
 ## Features
 
