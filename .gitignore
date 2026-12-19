@@ -1,0 +1,12 @@
+
+dataset/
+frames/
+predictions.png
+debug_grid.jpg
+confusion_matrix.png
+__pycache__/
+*.pyc
+controllers/camera_view/overhead.png
+controllers/chess_controller/state.json
+controllers/chess_controller/human_moves.txt
+stockfish/stockfish.exe

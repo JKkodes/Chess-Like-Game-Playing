@@ -1,0 +1,3 @@
+# Put the full path of stockfish.exe on the next line (no quotes needed), then save.
+# Example:
+"C:\Users\JK\Desktop\Chess Like Game Playing\robochess\stockfish\stockfish.exe"

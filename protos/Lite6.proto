@@ -1,0 +1,435 @@
+#VRML_SIM R2023b utf8
+# license: Apache License 2.0
+# license url: http://www.apache.org/licenses/LICENSE-2.0
+# This is a proto file for Webots for the Lite6
+# Extracted from: /tmp/claude-0/-home-claude/4f296bc6-769f-51c8-ace3-105bc82eecce/scratchpad/build/lite6/lite6.urdf
+
+PROTO Lite6 [
+  field  SFVec3f     translation     0 0 0
+  field  SFRotation  rotation        0 0 1 0
+  field  SFString    name            "Lite6"  # Is `Robot.name`.
+  field  SFString    controller      "void"   # Is `Robot.controller`.
+  field  MFString    controllerArgs  []       # Is `Robot.controllerArgs`.
+  field  SFString    customData      ""       # Is `Robot.customData`.
+  field  SFBool      supervisor      TRUE     # Is `Robot.supervisor`.
+  field  SFBool      synchronization TRUE     # Is `Robot.synchronization`.
+  field  SFBool      selfCollision   FALSE    # Is `Robot.selfCollision`.
+]
+{
+  Robot {
+    translation IS translation
+    rotation IS rotation
+    controller IS controller
+    controllerArgs IS controllerArgs
+    customData IS customData
+    supervisor IS supervisor
+    synchronization IS synchronization
+    selfCollision IS selfCollision
+    children [
+      Shape {
+        appearance DEF white PBRAppearance {
+          baseColor 0.920000 0.920000 0.920000
+          roughness 1.000000
+          metalness 0
+        }
+        geometry DEF link_base Mesh {
+          url "../lite6/meshes/visual/link_base.stl"
+        }
+      }
+      DEF joint1 HingeJoint {
+        jointParameters HingeJointParameters {
+          axis 0.000000 0.000000 1.000000
+          anchor 0.000000 0.000000 0.243500
+          dampingConstant 1.0
+          staticFriction 1.0
+        }
+        device [
+          RotationalMotor {
+            name "joint1"
+            maxVelocity 3.14
+            minPosition -6.28319
+            maxPosition 6.28319
+            maxTorque 50.0
+          }
+          PositionSensor {
+            name "joint1_sensor"
+          }
+        ]
+        endPoint DEF link1 Solid {
+          translation 0.000000 0.000000 0.243500
+          children [
+            Shape {
+              appearance USE white
+              geometry DEF link1 Mesh {
+                url "../lite6/meshes/visual/link1.stl"
+              }
+            }
+            DEF joint2 HingeJoint {
+              jointParameters HingeJointParameters {
+                axis -0.000011 1.000000 0.000000
+                dampingConstant 1.0
+                staticFriction 1.0
+              }
+              device [
+                RotationalMotor {
+                  name "joint2"
+                  maxVelocity 3.14
+                  minPosition -2.61799
+                  maxPosition 2.61799
+                  maxTorque 50.0
+                }
+                PositionSensor {
+                  name "joint2_sensor"
+                }
+              ]
+              endPoint DEF link2 Solid {
+                rotation 0.577350 0.577354 0.577347 4.188799
+                children [
+                  Shape {
+                    appearance USE white
+                    geometry DEF link2 Mesh {
+                      url "../lite6/meshes/visual/link2.stl"
+                    }
+                  }
+                  DEF joint3 HingeJoint {
+                    jointParameters HingeJointParameters {
+                      axis 0.000007 0.000000 -1.000000
+                      anchor 0.200200 0.000000 0.000000
+                      dampingConstant 1.0
+                      staticFriction 1.0
+                    }
+                    device [
+                      RotationalMotor {
+                        name "joint3"
+                        maxVelocity 3.14
+                        minPosition -0.061087
+                        maxPosition 5.235988
+                        maxTorque 32.0
+                      }
+                      PositionSensor {
+                        name "joint3_sensor"
+                      }
+                    ]
+                    endPoint DEF link3 Solid {
+                      translation 0.200200 0.000000 0.000000
+                      rotation -0.707105 -0.707108 -0.000003 3.141598
+                      children [
+                        Shape {
+                          appearance USE white
+                          geometry DEF link3 Mesh {
+                            url "../lite6/meshes/visual/link3.stl"
+                          }
+                        }
+                        DEF joint4 HingeJoint {
+                          jointParameters HingeJointParameters {
+                            axis 0.000000 -1.000000 -0.000004
+                            anchor 0.087000 -0.227610 0.000000
+                            dampingConstant 1.0
+                            staticFriction 1.0
+                          }
+                          device [
+                            RotationalMotor {
+                              name "joint4"
+                              maxVelocity 3.14
+                              minPosition -6.28319
+                              maxPosition 6.28319
+                              maxTorque 32.0
+                            }
+                            PositionSensor {
+                              name "joint4_sensor"
+                            }
+                          ]
+                          endPoint DEF link4 Solid {
+                            translation 0.087000 -0.227610 0.000000
+                            rotation 1.000000 0.000000 0.000000 1.570800
+                            children [
+                              Shape {
+                                appearance USE white
+                                geometry DEF link4 Mesh {
+                                  url "../lite6/meshes/visual/link4.stl"
+                                }
+                              }
+                              DEF joint5 HingeJoint {
+                                jointParameters HingeJointParameters {
+                                  axis 0.000000 -1.000000 -0.000004
+                                  dampingConstant 1.0
+                                  staticFriction 1.0
+                                }
+                                device [
+                                  RotationalMotor {
+                                    name "joint5"
+                                    maxVelocity 3.14
+                                    minPosition -2.1642
+                                    maxPosition 2.1642
+                                    maxTorque 32.0
+                                  }
+                                  PositionSensor {
+                                    name "joint5_sensor"
+                                  }
+                                ]
+                                endPoint DEF link5 Solid {
+                                  rotation 1.000000 0.000000 0.000000 1.570800
+                                  children [
+                                    Shape {
+                                      appearance USE white
+                                      geometry DEF link5 Mesh {
+                                        url "../lite6/meshes/visual/link5.stl"
+                                      }
+                                    }
+                                    DEF joint6 HingeJoint {
+                                      jointParameters HingeJointParameters {
+                                        axis 0.000000 1.000000 -0.000004
+                                        anchor 0.000000 0.062500 0.000000
+                                        dampingConstant 1.0
+                                        staticFriction 1.0
+                                      }
+                                      device [
+                                        RotationalMotor {
+                                          name "joint6"
+                                          maxVelocity 3.14
+                                          minPosition -6.28319
+                                          maxPosition 6.28319
+                                          maxTorque 20.0
+                                        }
+                                        PositionSensor {
+                                          name "joint6_sensor"
+                                        }
+                                      ]
+                                      endPoint DEF link6 Solid {
+                                        translation 0.000000 0.062500 0.000000
+                                        rotation -1.000000 0.000000 0.000000 1.570800
+                                        children [
+                                          Shape {
+                                            appearance USE white
+                                            geometry DEF link6 Mesh {
+                                              url "../lite6/meshes/visual/link6.stl"
+                                            }
+                                          }
+                                          DEF gripper_body Solid {
+                                            children [
+                                              Pose {
+                                                translation 0.000000 0.000000 0.030000
+                                                children [
+                                                  Shape {
+                                                    appearance DEF gripper_body_m PBRAppearance {
+                                                      baseColor 0.300000 0.300000 0.300000
+                                                      roughness 1.000000
+                                                      metalness 0
+                                                    }
+                                                    geometry Box {
+                                                       size 0.040000 0.052000 0.060000
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                              DEF finger_left_joint SliderJoint {
+                                                jointParameters JointParameters {
+                                                  axis 0.000000 -1.000000 0.000000
+                                                  dampingConstant 1.0
+                                                  staticFriction 0.5
+                                                }
+                                                device [
+                                                  LinearMotor {
+                                                    name "finger_left_joint"
+                                                    maxVelocity 0.1
+                                                    maxPosition 0.012
+                                                    maxForce 10.0
+                                                  }
+                                                  PositionSensor {
+                                                    name "finger_left_joint_sensor"
+                                                  }
+                                                ]
+                                                endPoint DEF finger_left Solid {
+                                                  translation 0.000000 0.020500 0.060000
+                                                  children [
+                                                    Pose {
+                                                      translation 0.000000 0.000000 0.025000
+                                                      children [
+                                                        Shape {
+                                                          appearance DEF finger_left_m PBRAppearance {
+                                                            baseColor 0.150000 0.150000 0.150000
+                                                            roughness 1.000000
+                                                            metalness 0
+                                                          }
+                                                          geometry Box {
+                                                             size 0.012000 0.008000 0.050000
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                  name "finger_left"
+ contactMaterial "finger"
+                                                  boundingObject Pose {
+ translation 0 0 0.025
+ children [ Box { size 0.012000 0.008000 0.050000 } ]
+ }
+                                                  physics Physics {
+                                                    density -1
+                                                    mass 0.050000
+                                                    centerOfMass [ 0.000000 0.000000 0.000000 ]
+                                                    inertiaMatrix [
+                                                      1.068333e-05 1.101667e-05 8.666667e-07
+                                                      0.000000e+00 0.000000e+00 0.000000e+00
+                                                    ]
+                                                  }
+                                                }
+                                              }
+                                              DEF finger_right_joint SliderJoint {
+                                                jointParameters JointParameters {
+                                                  axis 0.000000 1.000000 0.000000
+                                                  dampingConstant 1.0
+                                                  staticFriction 0.5
+                                                }
+                                                device [
+                                                  LinearMotor {
+                                                    name "finger_right_joint"
+                                                    maxVelocity 0.1
+                                                    maxPosition 0.012
+                                                    maxForce 10.0
+                                                  }
+                                                  PositionSensor {
+                                                    name "finger_right_joint_sensor"
+                                                  }
+                                                ]
+                                                endPoint DEF finger_right Solid {
+                                                  translation 0.000000 -0.020500 0.060000
+                                                  children [
+                                                    Pose {
+                                                      translation 0.000000 0.000000 0.025000
+                                                      children [
+                                                        Shape {
+                                                          appearance DEF finger_right_m PBRAppearance {
+                                                            baseColor 0.150000 0.150000 0.150000
+                                                            roughness 1.000000
+                                                            metalness 0
+                                                          }
+                                                          geometry Box {
+                                                             size 0.012000 0.008000 0.050000
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                  name "finger_right"
+ contactMaterial "finger"
+                                                  boundingObject Pose {
+ translation 0 0 0.025
+ children [ Box { size 0.012000 0.008000 0.050000 } ]
+ }
+                                                  physics Physics {
+                                                    density -1
+                                                    mass 0.050000
+                                                    centerOfMass [ 0.000000 0.000000 0.000000 ]
+                                                    inertiaMatrix [
+                                                      1.068333e-05 1.101667e-05 8.666667e-07
+                                                      0.000000e+00 0.000000e+00 0.000000e+00
+                                                    ]
+                                                  }
+                                                }
+                                              }
+                                            ]
+                                            name "gripper_body"
+                                            boundingObject Pose {
+ translation 0 0 0.03
+ children [ Box { size 0.040000 0.052000 0.060000 } ]
+ }
+                                            physics Physics {
+                                              density -1
+                                              mass 0.400000
+                                              centerOfMass [ 0.000000 0.000000 0.000000 ]
+                                              inertiaMatrix [
+                                                3.900000e-04 2.400000e-04 3.900000e-04
+                                                0.000000e+00 0.000000e+00 0.000000e+00
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                        name "link6"
+                                        boundingObject USE link6
+                                        physics Physics {
+                                          density -1
+                                          mass 0.130000
+                                          centerOfMass [ 0.000000 -0.001940 -0.010200 ]
+                                          inertiaMatrix [
+                                            7.726000e-05 8.566500e-05 1.481400e-04
+                                            -1.000000e-06 -4.000000e-07 6.000000e-07
+                                          ]
+                                        }
+                                      }
+                                    }
+                                  ]
+                                  name "link5"
+                                  boundingObject USE link5
+                                  physics Physics {
+                                    density -1
+                                    mass 0.804000
+                                    centerOfMass [ 0.000000 0.010000 0.001900 ]
+                                    inertiaMatrix [
+                                      5.668000e-04 5.077000e-04 5.300000e-04
+                                      -6.000000e-07 5.300000e-06 4.800000e-07
+                                    ]
+                                  }
+                                }
+                              }
+                            ]
+                            name "link4"
+                            boundingObject USE link4
+                            physics Physics {
+                              density -1
+                              mass 1.284000
+                              centerOfMass [ -0.002000 -0.028500 -0.081300 ]
+                              inertiaMatrix [
+                                3.705000e-03 3.045500e-03 1.541300e-03
+                                2.000000e-06 -7.170000e-06 9.318800e-04
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                      name "link3"
+                      boundingObject USE link3
+                      physics Physics {
+                        density -1
+                        mass 0.953000
+                        centerOfMass [ 0.072000 -0.035700 -0.001000 ]
+                        inertiaMatrix [
+                          8.861000e-04 1.578500e-03 1.846770e-03
+                          3.928700e-04 -7.066000e-05 2.445000e-05
+                        ]
+                      }
+                    }
+                  }
+                ]
+                name "link2"
+                boundingObject USE link2
+                physics Physics {
+                  density -1
+                  mass 1.340000
+                  centerOfMass [ 0.179000 0.000000 0.058400 ]
+                  inertiaMatrix [
+                    1.585400e-03 5.609700e-03 4.850000e-03
+                    6.766000e-06 1.151360e-03 -1.140000e-06
+                  ]
+                }
+              }
+            }
+          ]
+          name "link1"
+          boundingObject USE link1
+          physics Physics {
+            density -1
+            mass 1.411000
+            centerOfMass [ -0.000360 0.041950 -0.002500 ]
+            inertiaMatrix [
+              1.451640e-03 8.873000e-04 1.319930e-03
+              -1.240000e-05 6.700000e-06 -1.255000e-04
+            ]
+          }
+        }
+      }
+    ]
+    name IS name
+    boundingObject USE link_base
+  }
+}
