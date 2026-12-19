@@ -152,10 +152,6 @@ A trained model, `square_cnn.pt`, is already included. Retrain only if you chang
 
 Webots R2025a, Python, PyTorch, python-chess, Stockfish 19, ikpy, NumPy, Pillow, Google Colab.
 
-## Team
-
-Javeria Khan, Dur-e-Adan, Ayesha. Course project for Introduction to Computer Vision (ICV).
-
 ## Acknowledgements
 
 [Webots](https://cyberbotics.com) · [python-chess](https://python-chess.readthedocs.io/) · [Stockfish](https://stockfishchess.org/) · [ikpy](https://github.com/Phylliade/ikpy) · [UFactory Lite 6](https://docs.lite6.ufactory.cc/)
