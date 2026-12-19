@@ -1,11 +1,7 @@
 <h1 align="center">♟️ Chess Like Game Playing</h1>
 
-[<p align="center">
-  <b>A vision-guided chess robot: a UFactory Lite 6 arm that sees the board through a camera and plays against you.</b>
-</p>
-
 <p align="center">
-  <img src="[https://imgages/Env.png" ](https://img.shields.io/badge/Simulator-Webots%20R2025a-blue)alt="Webots">
+  <img src="https://img.shields.io/badge/Simulator-Webots%20R2025a-blue" alt="Webots">
   <img src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Model-CNN%20(PyTorch)-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
   <img src="https://img.shields.io/badge/Engine-Stockfish%2019-green" alt="Stockfish">
