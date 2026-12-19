@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-  <img src="https://imgages/Env.png" alt="Webots"width="700">
+  <img src="[https://imgages/Env.png" ](https://img.shields.io/badge/Simulator-Webots%20R2025a-blue)alt="Webots">
   <img src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Model-CNN%20(PyTorch)-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
   <img src="https://img.shields.io/badge/Engine-Stockfish%2019-green" alt="Stockfish">
   <img src="https://img.shields.io/badge/Square%20accuracy-99.90%25-brightgreen" alt="Accuracy">
 </p>
-](https://img.shields.io/badge/Simulator-Webots%20R2025a-blue)
+
 ---
 
 ## Overview
