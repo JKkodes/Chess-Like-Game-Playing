@@ -1,6 +1,8 @@
-♟️ Chess Like Game Playing
+<h1 align="center">♟️ Chess Like Game Playing</h1>
 
-A vision-guided chess robot: a UFactory Lite 6 arm that sees the board through a camera and plays against you.
+<p align="center">
+  <b>A vision-guided chess robot: a UFactory Lite 6 arm that sees the board through a camera and plays against you.</b>
+</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Simulator-Webots%20R2025a-blue" alt="Webots">
   <img src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white" alt="Python">
