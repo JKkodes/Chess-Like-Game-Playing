@@ -1,6 +1,6 @@
 <h1 align="center">♟️ Chess Like Game Playing</h1>
 
-<p align="center">
+[<p align="center">
   <b>A vision-guided chess robot: a UFactory Lite 6 arm that sees the board through a camera and plays against you.</b>
 </p>
 
@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Engine-Stockfish%2019-green" alt="Stockfish">
   <img src="https://img.shields.io/badge/Square%20accuracy-99.90%25-brightgreen" alt="Accuracy">
 </p>
-
+](https://img.shields.io/badge/Simulator-Webots%20R2025a-blue)
 ---
 
 ## Overview
