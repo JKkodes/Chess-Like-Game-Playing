@@ -29,7 +29,7 @@ flowchart LR
     G -- "state.json: ready" --> B
  
 ```
-## SIM DEMO
+## SIM WORKING
 **[Watch the Demo](https://youtu.be/6yBFCJyyyUU)**
 
 ## Features
